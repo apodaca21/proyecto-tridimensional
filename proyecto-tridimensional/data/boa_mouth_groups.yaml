@@ -1,0 +1,19 @@
+# BOA — Dataset YOLOv8 (6 grupos dentales, no FDI por diente)
+# Estructura esperada:
+#   data/dental_dataset/images/train/
+#   data/dental_dataset/images/val/
+#   data/dental_dataset/labels/train/
+#   data/dental_dataset/labels/val/
+
+path: dental_dataset
+train: images/train
+val: images/val
+
+nc: 6
+names:
+  0: inc_sup
+  1: inc_inf
+  2: can_sup
+  3: can_inf
+  4: post_sup
+  5: post_inf

@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# macOS
+.DS_Store
+
+# BOA — generados localmente (no subir)
+sesiones_boa/
+runs/
+data/captures/
+
+# Modelos entrenados (muy pesados; ver models/README.md)
+models/*.pt
+models/*.onnx
+models/*.engine
+
+# Secretos
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
